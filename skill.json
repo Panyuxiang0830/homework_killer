@@ -1,0 +1,27 @@
+{
+  "name": "homework-killer",
+  "description": "智能代写作业skill：按题目顺序回答，支持LaTeX公式和Jupyter代码，自动生成takeaway学习笔记",
+  "version": "1.0.0",
+  "author": "Claude",
+  "parameters": {
+    "input_path": {
+      "type": "string",
+      "description": "作业文件夹路径",
+      "required": true
+    },
+    "output_path": {
+      "type": "string",
+      "description": "输出文件夹路径",
+      "required": true
+    }
+  },
+  "file_types": [
+    "pdf",
+    "docx",
+    "pptx",
+    "xlsx",
+    "txt",
+    "md",
+    "tex"
+  ]
+}
